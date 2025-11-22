@@ -1,0 +1,6 @@
+train: "E:/Parth/Mosquito-and-Vector-Detection-AI-Model/train/images"
+val: "E:/Parth/Mosquito-and-Vector-Detection-AI-Model/val/images"
+test: "E:/Parth/Mosquito-and-Vector-Detection-AI-Model/test/images"
+
+nc: 3
+names: ['Breeding Place', 'Mosquito', 'Mosquito Swarm']

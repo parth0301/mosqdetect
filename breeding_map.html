@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_fd62359595afff913e2c30096555b9e6 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_fd62359595afff913e2c30096555b9e6" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_fd62359595afff913e2c30096555b9e6 = L.map(
+                "map_fd62359595afff913e2c30096555b9e6",
+                {
+                    center: [19.074470192307693, 72.89970491452993],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 13,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_d7841f3655427d178c527ccd63dd028e = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors", "detectRetina": false, "maxNativeZoom": 19, "maxZoom": 19, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            );
+        
+    
+            tile_layer_d7841f3655427d178c527ccd63dd028e.addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var marker_e1b67ee9635073b05a88245205f64be4 = L.marker(
+                [19.073205555555557, 72.90023333333333],
+                {}
+            ).addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var icon_844244e35c672b3ea9548019df202c27 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "exclamation-triangle", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_e1b67ee9635073b05a88245205f64be4.setIcon(icon_844244e35c672b3ea9548019df202c27);
+        
+    
+        var popup_6198a2dd5d5e371013e7840bc3c692c8 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_81cd3a93d760a8e13f16df7cd46de956 = $(`<div id="html_81cd3a93d760a8e13f16df7cd46de956" style="width: 100.0%; height: 100.0%;">         <b>Breeding Place Detected</b><br>         Image: IMG_4352.JPG<br>         Probability: 55.76%<br>         Time: 2025-11-03 14:19:32<br>         Coordinates: (19.073206, 72.900233)         </div>`)[0];
+                popup_6198a2dd5d5e371013e7840bc3c692c8.setContent(html_81cd3a93d760a8e13f16df7cd46de956);
+            
+        
+
+        marker_e1b67ee9635073b05a88245205f64be4.bindPopup(popup_6198a2dd5d5e371013e7840bc3c692c8)
+        ;
+
+        
+    
+    
+            marker_e1b67ee9635073b05a88245205f64be4.bindTooltip(
+                `<div>
+                     Breeding Place - 55.8%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_f1e8ad1acbf3b39d9156b133f2d9b48c = L.marker(
+                [19.077966666666665, 72.89826388888889],
+                {}
+            ).addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var icon_8a84f714cfe6784bae7b78d4302b63a5 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "exclamation-triangle", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_f1e8ad1acbf3b39d9156b133f2d9b48c.setIcon(icon_8a84f714cfe6784bae7b78d4302b63a5);
+        
+    
+        var popup_333416817cbc483c92346fef534e8e50 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_8d6b820a1b83577fb274b1b5fb0b2864 = $(`<div id="html_8d6b820a1b83577fb274b1b5fb0b2864" style="width: 100.0%; height: 100.0%;">         <b>Breeding Place Detected</b><br>         Image: IMG_4356.JPG<br>         Probability: 43.60%<br>         Time: 2025-11-03 14:19:34<br>         Coordinates: (19.077967, 72.898264)         </div>`)[0];
+                popup_333416817cbc483c92346fef534e8e50.setContent(html_8d6b820a1b83577fb274b1b5fb0b2864);
+            
+        
+
+        marker_f1e8ad1acbf3b39d9156b133f2d9b48c.bindPopup(popup_333416817cbc483c92346fef534e8e50)
+        ;
+
+        
+    
+    
+            marker_f1e8ad1acbf3b39d9156b133f2d9b48c.bindTooltip(
+                `<div>
+                     Breeding Place - 43.6%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b317a30691a48dbb79d38be280ef8009 = L.marker(
+                [19.077938888888887, 72.89827222222223],
+                {}
+            ).addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var icon_9905cfddf1738ab1006f75579f489dfe = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "exclamation-triangle", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_b317a30691a48dbb79d38be280ef8009.setIcon(icon_9905cfddf1738ab1006f75579f489dfe);
+        
+    
+        var popup_7a434ec8cf3c904a5354d6fe1ca6d7af = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_8f51bb5991dfe175edf91879f4eb8d52 = $(`<div id="html_8f51bb5991dfe175edf91879f4eb8d52" style="width: 100.0%; height: 100.0%;">         <b>Breeding Place Detected</b><br>         Image: IMG_4357(1).JPG<br>         Probability: 46.71%<br>         Time: 2025-11-03 14:19:35<br>         Coordinates: (19.077939, 72.898272)         </div>`)[0];
+                popup_7a434ec8cf3c904a5354d6fe1ca6d7af.setContent(html_8f51bb5991dfe175edf91879f4eb8d52);
+            
+        
+
+        marker_b317a30691a48dbb79d38be280ef8009.bindPopup(popup_7a434ec8cf3c904a5354d6fe1ca6d7af)
+        ;
+
+        
+    
+    
+            marker_b317a30691a48dbb79d38be280ef8009.bindTooltip(
+                `<div>
+                     Breeding Place - 46.7%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_4e78b7c6ba80ba2c3e4414dcef8b9a2d = L.marker(
+                [19.077938888888887, 72.89827222222223],
+                {}
+            ).addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var icon_d862b0b34466b46cd6d80025de5fc194 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "exclamation-triangle", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_4e78b7c6ba80ba2c3e4414dcef8b9a2d.setIcon(icon_d862b0b34466b46cd6d80025de5fc194);
+        
+    
+        var popup_551760671149c387d4b704d795998fbd = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_e49abd7a937c98f329dd1c38b40a6e02 = $(`<div id="html_e49abd7a937c98f329dd1c38b40a6e02" style="width: 100.0%; height: 100.0%;">         <b>Breeding Place Detected</b><br>         Image: IMG_4357.JPG<br>         Probability: 46.71%<br>         Time: 2025-11-03 14:19:36<br>         Coordinates: (19.077939, 72.898272)         </div>`)[0];
+                popup_551760671149c387d4b704d795998fbd.setContent(html_e49abd7a937c98f329dd1c38b40a6e02);
+            
+        
+
+        marker_4e78b7c6ba80ba2c3e4414dcef8b9a2d.bindPopup(popup_551760671149c387d4b704d795998fbd)
+        ;
+
+        
+    
+    
+            marker_4e78b7c6ba80ba2c3e4414dcef8b9a2d.bindTooltip(
+                `<div>
+                     Breeding Place - 46.7%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_7f7953b8452221c8109bf44ee1eb38fd = L.marker(
+                [19.07795, 72.89821388888889],
+                {}
+            ).addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var icon_febd8734ed24b8d3ace9b85088d0b12d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "exclamation-triangle", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_7f7953b8452221c8109bf44ee1eb38fd.setIcon(icon_febd8734ed24b8d3ace9b85088d0b12d);
+        
+    
+        var popup_c120d1cb5480e64936ca1c81cec15bda = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_fc2ddfc09347c1d7652bb47bb8ac2189 = $(`<div id="html_fc2ddfc09347c1d7652bb47bb8ac2189" style="width: 100.0%; height: 100.0%;">         <b>Breeding Place Detected</b><br>         Image: IMG_4358(1).JPG<br>         Probability: 37.20%<br>         Time: 2025-11-03 14:19:36<br>         Coordinates: (19.077950, 72.898214)         </div>`)[0];
+                popup_c120d1cb5480e64936ca1c81cec15bda.setContent(html_fc2ddfc09347c1d7652bb47bb8ac2189);
+            
+        
+
+        marker_7f7953b8452221c8109bf44ee1eb38fd.bindPopup(popup_c120d1cb5480e64936ca1c81cec15bda)
+        ;
+
+        
+    
+    
+            marker_7f7953b8452221c8109bf44ee1eb38fd.bindTooltip(
+                `<div>
+                     Breeding Place - 37.2%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_29491467b5509aecf3c7ea9241409bf3 = L.marker(
+                [19.07795, 72.89821388888889],
+                {}
+            ).addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var icon_416b28f76a8982577537af594ef01165 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "exclamation-triangle", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_29491467b5509aecf3c7ea9241409bf3.setIcon(icon_416b28f76a8982577537af594ef01165);
+        
+    
+        var popup_1086ab4ec2fc12571fd22cac39748557 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_779af20878b9da2544ed4ae799c42f14 = $(`<div id="html_779af20878b9da2544ed4ae799c42f14" style="width: 100.0%; height: 100.0%;">         <b>Breeding Place Detected</b><br>         Image: IMG_4358.JPG<br>         Probability: 37.20%<br>         Time: 2025-11-03 14:19:37<br>         Coordinates: (19.077950, 72.898214)         </div>`)[0];
+                popup_1086ab4ec2fc12571fd22cac39748557.setContent(html_779af20878b9da2544ed4ae799c42f14);
+            
+        
+
+        marker_29491467b5509aecf3c7ea9241409bf3.bindPopup(popup_1086ab4ec2fc12571fd22cac39748557)
+        ;
+
+        
+    
+    
+            marker_29491467b5509aecf3c7ea9241409bf3.bindTooltip(
+                `<div>
+                     Breeding Place - 37.2%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_1fea303e1002f775cf7af754076c5787 = L.marker(
+                [19.077938888888887, 72.89825277777778],
+                {}
+            ).addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var icon_f70566d686c565552aa151833789a0cd = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "exclamation-triangle", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_1fea303e1002f775cf7af754076c5787.setIcon(icon_f70566d686c565552aa151833789a0cd);
+        
+    
+        var popup_8bafc4f932883343d815e9b7f23e1a71 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_85fd33a7e6788eeacfeca51cb873a293 = $(`<div id="html_85fd33a7e6788eeacfeca51cb873a293" style="width: 100.0%; height: 100.0%;">         <b>Breeding Place Detected</b><br>         Image: IMG_4359.JPG<br>         Probability: 60.82%<br>         Time: 2025-11-03 14:19:38<br>         Coordinates: (19.077939, 72.898253)         </div>`)[0];
+                popup_8bafc4f932883343d815e9b7f23e1a71.setContent(html_85fd33a7e6788eeacfeca51cb873a293);
+            
+        
+
+        marker_1fea303e1002f775cf7af754076c5787.bindPopup(popup_8bafc4f932883343d815e9b7f23e1a71)
+        ;
+
+        
+    
+    
+            marker_1fea303e1002f775cf7af754076c5787.bindTooltip(
+                `<div>
+                     Breeding Place - 60.8%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_a78b109f80d8dc513e7430051a988eba = L.marker(
+                [19.0782, 72.89804444444445],
+                {}
+            ).addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var icon_52959790f0e3f7725275351390a47cd8 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "exclamation-triangle", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_a78b109f80d8dc513e7430051a988eba.setIcon(icon_52959790f0e3f7725275351390a47cd8);
+        
+    
+        var popup_7b9baa717c66c6bd11cee05bb0b634a1 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_35f6480c57ebc61b27c2bbe262e774ca = $(`<div id="html_35f6480c57ebc61b27c2bbe262e774ca" style="width: 100.0%; height: 100.0%;">         <b>Breeding Place Detected</b><br>         Image: IMG_4366(1).JPG<br>         Probability: 34.22%<br>         Time: 2025-11-03 14:19:41<br>         Coordinates: (19.078200, 72.898044)         </div>`)[0];
+                popup_7b9baa717c66c6bd11cee05bb0b634a1.setContent(html_35f6480c57ebc61b27c2bbe262e774ca);
+            
+        
+
+        marker_a78b109f80d8dc513e7430051a988eba.bindPopup(popup_7b9baa717c66c6bd11cee05bb0b634a1)
+        ;
+
+        
+    
+    
+            marker_a78b109f80d8dc513e7430051a988eba.bindTooltip(
+                `<div>
+                     Breeding Place - 34.2%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_df54d3992d4649f6585e54a4bd8f28e9 = L.marker(
+                [19.0782, 72.89804444444445],
+                {}
+            ).addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var icon_681d2fea74aaa884e11a1f5a0f2ca579 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "exclamation-triangle", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_df54d3992d4649f6585e54a4bd8f28e9.setIcon(icon_681d2fea74aaa884e11a1f5a0f2ca579);
+        
+    
+        var popup_3bc4ebc02d8e892748b1a155ef5e3a48 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_801c0d3e7195c586fd9975f8324b62d2 = $(`<div id="html_801c0d3e7195c586fd9975f8324b62d2" style="width: 100.0%; height: 100.0%;">         <b>Breeding Place Detected</b><br>         Image: IMG_4366.JPG<br>         Probability: 34.22%<br>         Time: 2025-11-03 14:19:42<br>         Coordinates: (19.078200, 72.898044)         </div>`)[0];
+                popup_3bc4ebc02d8e892748b1a155ef5e3a48.setContent(html_801c0d3e7195c586fd9975f8324b62d2);
+            
+        
+
+        marker_df54d3992d4649f6585e54a4bd8f28e9.bindPopup(popup_3bc4ebc02d8e892748b1a155ef5e3a48)
+        ;
+
+        
+    
+    
+            marker_df54d3992d4649f6585e54a4bd8f28e9.bindTooltip(
+                `<div>
+                     Breeding Place - 34.2%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_dabbbe9bda078c3c21078782b0e78428 = L.marker(
+                [19.072975, 72.89978611111111],
+                {}
+            ).addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var icon_3d8890a8e5492bb1d2aea7a0b05be8a0 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "exclamation-triangle", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_dabbbe9bda078c3c21078782b0e78428.setIcon(icon_3d8890a8e5492bb1d2aea7a0b05be8a0);
+        
+    
+        var popup_df909b6dafb506439e4040b39dbe48af = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_7ee84689de6a3952f8e3cbdf82bfeaaa = $(`<div id="html_7ee84689de6a3952f8e3cbdf82bfeaaa" style="width: 100.0%; height: 100.0%;">         <b>Breeding Place Detected</b><br>         Image: IMG_8108.JPG<br>         Probability: 83.59%<br>         Time: 2025-11-03 14:19:46<br>         Coordinates: (19.072975, 72.899786)         </div>`)[0];
+                popup_df909b6dafb506439e4040b39dbe48af.setContent(html_7ee84689de6a3952f8e3cbdf82bfeaaa);
+            
+        
+
+        marker_dabbbe9bda078c3c21078782b0e78428.bindPopup(popup_df909b6dafb506439e4040b39dbe48af)
+        ;
+
+        
+    
+    
+            marker_dabbbe9bda078c3c21078782b0e78428.bindTooltip(
+                `<div>
+                     Breeding Place - 83.6%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_9bb8b436ae4daf433f2034f391f1567d = L.marker(
+                [19.07306388888889, 72.89995555555556],
+                {}
+            ).addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var icon_4fbf931f863c6c400043ece207b95c04 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "exclamation-triangle", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_9bb8b436ae4daf433f2034f391f1567d.setIcon(icon_4fbf931f863c6c400043ece207b95c04);
+        
+    
+        var popup_574d488961cc7a2db81dfb01c5142eec = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_fd222182014f9fd112dc3447519083ff = $(`<div id="html_fd222182014f9fd112dc3447519083ff" style="width: 100.0%; height: 100.0%;">         <b>Breeding Place Detected</b><br>         Image: IMG_8110.JPG<br>         Probability: 65.48%<br>         Time: 2025-11-03 14:19:47<br>         Coordinates: (19.073064, 72.899956)         </div>`)[0];
+                popup_574d488961cc7a2db81dfb01c5142eec.setContent(html_fd222182014f9fd112dc3447519083ff);
+            
+        
+
+        marker_9bb8b436ae4daf433f2034f391f1567d.bindPopup(popup_574d488961cc7a2db81dfb01c5142eec)
+        ;
+
+        
+    
+    
+            marker_9bb8b436ae4daf433f2034f391f1567d.bindTooltip(
+                `<div>
+                     Breeding Place - 65.5%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_6107f5be6f9abad72c6a5ac66e52364d = L.marker(
+                [19.07272222222222, 72.90035277777778],
+                {}
+            ).addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var icon_f458bb305888cca84bac17e6028fafb9 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "exclamation-triangle", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_6107f5be6f9abad72c6a5ac66e52364d.setIcon(icon_f458bb305888cca84bac17e6028fafb9);
+        
+    
+        var popup_76693c77cea13c24688d9ae5a2eda7d8 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_cc98ac5923ca5dcf72f93aee5fd36a73 = $(`<div id="html_cc98ac5923ca5dcf72f93aee5fd36a73" style="width: 100.0%; height: 100.0%;">         <b>Breeding Place Detected</b><br>         Image: IMG_8114.JPG<br>         Probability: 41.19%<br>         Time: 2025-11-03 14:19:49<br>         Coordinates: (19.072722, 72.900353)         </div>`)[0];
+                popup_76693c77cea13c24688d9ae5a2eda7d8.setContent(html_cc98ac5923ca5dcf72f93aee5fd36a73);
+            
+        
+
+        marker_6107f5be6f9abad72c6a5ac66e52364d.bindPopup(popup_76693c77cea13c24688d9ae5a2eda7d8)
+        ;
+
+        
+    
+    
+            marker_6107f5be6f9abad72c6a5ac66e52364d.bindTooltip(
+                `<div>
+                     Breeding Place - 41.2%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_527b7963c0954fd74d35e19367476508 = L.marker(
+                [19.072716666666665, 72.90034444444446],
+                {}
+            ).addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var icon_c6f4d46c6be71ef80bef680336d606a8 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "exclamation-triangle", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_527b7963c0954fd74d35e19367476508.setIcon(icon_c6f4d46c6be71ef80bef680336d606a8);
+        
+    
+        var popup_46eef366ed726a86b243945c5507b106 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_e6f0cf8ce716bbba1aef6b3245a96100 = $(`<div id="html_e6f0cf8ce716bbba1aef6b3245a96100" style="width: 100.0%; height: 100.0%;">         <b>Breeding Place Detected</b><br>         Image: IMG_8115.JPG<br>         Probability: 40.17%<br>         Time: 2025-11-03 14:19:50<br>         Coordinates: (19.072717, 72.900344)         </div>`)[0];
+                popup_46eef366ed726a86b243945c5507b106.setContent(html_e6f0cf8ce716bbba1aef6b3245a96100);
+            
+        
+
+        marker_527b7963c0954fd74d35e19367476508.bindPopup(popup_46eef366ed726a86b243945c5507b106)
+        ;
+
+        
+    
+    
+            marker_527b7963c0954fd74d35e19367476508.bindTooltip(
+                `<div>
+                     Breeding Place - 40.2%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_a1f4316df0dc9ba5901b4b312485ed9a = L.marker(
+                [19.072733333333332, 72.90031944444445],
+                {}
+            ).addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var icon_5703ea9d71df57bf126f6534bfde0f4b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "exclamation-triangle", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_a1f4316df0dc9ba5901b4b312485ed9a.setIcon(icon_5703ea9d71df57bf126f6534bfde0f4b);
+        
+    
+        var popup_752806e8548ba3e5b7afc6abd24c699f = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_0b9058d54732a59c2953327ca8f5ec61 = $(`<div id="html_0b9058d54732a59c2953327ca8f5ec61" style="width: 100.0%; height: 100.0%;">         <b>Breeding Place Detected</b><br>         Image: IMG_8116.JPG<br>         Probability: 71.77%<br>         Time: 2025-11-03 14:19:50<br>         Coordinates: (19.072733, 72.900319)         </div>`)[0];
+                popup_752806e8548ba3e5b7afc6abd24c699f.setContent(html_0b9058d54732a59c2953327ca8f5ec61);
+            
+        
+
+        marker_a1f4316df0dc9ba5901b4b312485ed9a.bindPopup(popup_752806e8548ba3e5b7afc6abd24c699f)
+        ;
+
+        
+    
+    
+            marker_a1f4316df0dc9ba5901b4b312485ed9a.bindTooltip(
+                `<div>
+                     Breeding Place - 71.8%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_5157c3601ab9183049ff9a9f4790169c = L.marker(
+                [19.0727, 72.90035],
+                {}
+            ).addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var icon_25d4ef3dc4d640d307e3fdb26c9c8017 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "exclamation-triangle", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_5157c3601ab9183049ff9a9f4790169c.setIcon(icon_25d4ef3dc4d640d307e3fdb26c9c8017);
+        
+    
+        var popup_5a41d0c6e6064228768e9095a3c9552b = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_fcd00eab5d9ab3107bc21b44545bd0c0 = $(`<div id="html_fcd00eab5d9ab3107bc21b44545bd0c0" style="width: 100.0%; height: 100.0%;">         <b>Breeding Place Detected</b><br>         Image: IMG_8118.JPG<br>         Probability: 31.08%<br>         Time: 2025-11-03 14:19:52<br>         Coordinates: (19.072700, 72.900350)         </div>`)[0];
+                popup_5a41d0c6e6064228768e9095a3c9552b.setContent(html_fcd00eab5d9ab3107bc21b44545bd0c0);
+            
+        
+
+        marker_5157c3601ab9183049ff9a9f4790169c.bindPopup(popup_5a41d0c6e6064228768e9095a3c9552b)
+        ;
+
+        
+    
+    
+            marker_5157c3601ab9183049ff9a9f4790169c.bindTooltip(
+                `<div>
+                     Breeding Place - 31.1%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_f1de881b93f0e4b44871c8f4bf3a2535 = L.marker(
+                [19.072519444444445, 72.90031666666667],
+                {}
+            ).addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var icon_f3098235a4ca1009b6f85022eb5a4de8 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "exclamation-triangle", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_f1de881b93f0e4b44871c8f4bf3a2535.setIcon(icon_f3098235a4ca1009b6f85022eb5a4de8);
+        
+    
+        var popup_2dabcec0114e70b08f2de541b70670ee = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_c94351a53ec8bfed8d16f6f41de1d37b = $(`<div id="html_c94351a53ec8bfed8d16f6f41de1d37b" style="width: 100.0%; height: 100.0%;">         <b>Breeding Place Detected</b><br>         Image: IMG_8122.JPG<br>         Probability: 67.98%<br>         Time: 2025-11-03 14:19:57<br>         Coordinates: (19.072519, 72.900317)         </div>`)[0];
+                popup_2dabcec0114e70b08f2de541b70670ee.setContent(html_c94351a53ec8bfed8d16f6f41de1d37b);
+            
+        
+
+        marker_f1de881b93f0e4b44871c8f4bf3a2535.bindPopup(popup_2dabcec0114e70b08f2de541b70670ee)
+        ;
+
+        
+    
+    
+            marker_f1de881b93f0e4b44871c8f4bf3a2535.bindTooltip(
+                `<div>
+                     Breeding Place - 68.0%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_5c0ab4d37e5d1f6b40bde3743064d16f = L.marker(
+                [19.072688888888887, 72.90034166666668],
+                {}
+            ).addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var icon_e053b980b2dc174490a1629595ecc678 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "exclamation-triangle", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_5c0ab4d37e5d1f6b40bde3743064d16f.setIcon(icon_e053b980b2dc174490a1629595ecc678);
+        
+    
+        var popup_27e6b3c2863322aa8dfbc5e376791762 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_532d8f2fa498074e7876cfa3537c0066 = $(`<div id="html_532d8f2fa498074e7876cfa3537c0066" style="width: 100.0%; height: 100.0%;">         <b>Breeding Place Detected</b><br>         Image: IMG_8125.JPG<br>         Probability: 74.41%<br>         Time: 2025-11-03 14:19:59<br>         Coordinates: (19.072689, 72.900342)         </div>`)[0];
+                popup_27e6b3c2863322aa8dfbc5e376791762.setContent(html_532d8f2fa498074e7876cfa3537c0066);
+            
+        
+
+        marker_5c0ab4d37e5d1f6b40bde3743064d16f.bindPopup(popup_27e6b3c2863322aa8dfbc5e376791762)
+        ;
+
+        
+    
+    
+            marker_5c0ab4d37e5d1f6b40bde3743064d16f.bindTooltip(
+                `<div>
+                     Breeding Place - 74.4%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_f774c8937bd70c3fea5b947a0ada79f4 = L.marker(
+                [19.07275, 72.90030277777778],
+                {}
+            ).addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var icon_5a60ef2c965cf2c7d74e2661eb8502d9 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "exclamation-triangle", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_f774c8937bd70c3fea5b947a0ada79f4.setIcon(icon_5a60ef2c965cf2c7d74e2661eb8502d9);
+        
+    
+        var popup_490312374c028be18abfe8774c8e140f = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_a09ea36f2088321f8e1cc53f6535ac9e = $(`<div id="html_a09ea36f2088321f8e1cc53f6535ac9e" style="width: 100.0%; height: 100.0%;">         <b>Breeding Place Detected</b><br>         Image: IMG_8126.JPG<br>         Probability: 39.13%<br>         Time: 2025-11-03 14:19:59<br>         Coordinates: (19.072750, 72.900303)         </div>`)[0];
+                popup_490312374c028be18abfe8774c8e140f.setContent(html_a09ea36f2088321f8e1cc53f6535ac9e);
+            
+        
+
+        marker_f774c8937bd70c3fea5b947a0ada79f4.bindPopup(popup_490312374c028be18abfe8774c8e140f)
+        ;
+
+        
+    
+    
+            marker_f774c8937bd70c3fea5b947a0ada79f4.bindTooltip(
+                `<div>
+                     Breeding Place - 39.1%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_495623f8a460c17d27a97ed8d49b6a67 = L.marker(
+                [19.072905555555554, 72.90040555555557],
+                {}
+            ).addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var icon_3af93c9ded04aa2538939e902f4405d0 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "exclamation-triangle", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_495623f8a460c17d27a97ed8d49b6a67.setIcon(icon_3af93c9ded04aa2538939e902f4405d0);
+        
+    
+        var popup_8b01fcdd93580b68c0c216d6cab45184 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_15e66631ec6793bfbd140e4a8d2803ee = $(`<div id="html_15e66631ec6793bfbd140e4a8d2803ee" style="width: 100.0%; height: 100.0%;">         <b>Breeding Place Detected</b><br>         Image: IMG_8128.JPG<br>         Probability: 38.10%<br>         Time: 2025-11-03 14:20:01<br>         Coordinates: (19.072906, 72.900406)         </div>`)[0];
+                popup_8b01fcdd93580b68c0c216d6cab45184.setContent(html_15e66631ec6793bfbd140e4a8d2803ee);
+            
+        
+
+        marker_495623f8a460c17d27a97ed8d49b6a67.bindPopup(popup_8b01fcdd93580b68c0c216d6cab45184)
+        ;
+
+        
+    
+    
+            marker_495623f8a460c17d27a97ed8d49b6a67.bindTooltip(
+                `<div>
+                     Breeding Place - 38.1%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_842e1a6fcdad87d0eef4a2ce78fb56e6 = L.marker(
+                [19.072944444444445, 72.90058055555556],
+                {}
+            ).addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var icon_21c9b841e360f980cf7d86094355faed = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "exclamation-triangle", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_842e1a6fcdad87d0eef4a2ce78fb56e6.setIcon(icon_21c9b841e360f980cf7d86094355faed);
+        
+    
+        var popup_3aae28f6793b9b404e31ad4c6e8c462a = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_7e25c2193a30bedc1415b6c3a3c0b6a4 = $(`<div id="html_7e25c2193a30bedc1415b6c3a3c0b6a4" style="width: 100.0%; height: 100.0%;">         <b>Breeding Place Detected</b><br>         Image: IMG_8130.JPG<br>         Probability: 32.12%<br>         Time: 2025-11-03 14:20:02<br>         Coordinates: (19.072944, 72.900581)         </div>`)[0];
+                popup_3aae28f6793b9b404e31ad4c6e8c462a.setContent(html_7e25c2193a30bedc1415b6c3a3c0b6a4);
+            
+        
+
+        marker_842e1a6fcdad87d0eef4a2ce78fb56e6.bindPopup(popup_3aae28f6793b9b404e31ad4c6e8c462a)
+        ;
+
+        
+    
+    
+            marker_842e1a6fcdad87d0eef4a2ce78fb56e6.bindTooltip(
+                `<div>
+                     Breeding Place - 32.1%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_75f736e9f899e535a306e2395c55b646 = L.marker(
+                [19.072969444444443, 72.90071111111112],
+                {}
+            ).addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var icon_3c31d5e6fc72f4500afa3b8d77d2c6db = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "exclamation-triangle", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_75f736e9f899e535a306e2395c55b646.setIcon(icon_3c31d5e6fc72f4500afa3b8d77d2c6db);
+        
+    
+        var popup_fdf27f86e3bf829e3823d5ce6fec4124 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_a34c21cc64796658d3e7e6049593d848 = $(`<div id="html_a34c21cc64796658d3e7e6049593d848" style="width: 100.0%; height: 100.0%;">         <b>Breeding Place Detected</b><br>         Image: IMG_8132.JPG<br>         Probability: 38.03%<br>         Time: 2025-11-03 14:20:03<br>         Coordinates: (19.072969, 72.900711)         </div>`)[0];
+                popup_fdf27f86e3bf829e3823d5ce6fec4124.setContent(html_a34c21cc64796658d3e7e6049593d848);
+            
+        
+
+        marker_75f736e9f899e535a306e2395c55b646.bindPopup(popup_fdf27f86e3bf829e3823d5ce6fec4124)
+        ;
+
+        
+    
+    
+            marker_75f736e9f899e535a306e2395c55b646.bindTooltip(
+                `<div>
+                     Breeding Place - 38.0%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_96e34eed9a3456f630ce2e0eaa2fa869 = L.marker(
+                [19.07298888888889, 72.90083333333334],
+                {}
+            ).addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var icon_d3ed1639e9540835ccaf1639e88fd458 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "exclamation-triangle", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_96e34eed9a3456f630ce2e0eaa2fa869.setIcon(icon_d3ed1639e9540835ccaf1639e88fd458);
+        
+    
+        var popup_b720003134a37a49bba55d84aee1c609 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_de2d0a5b2ed7f96fafcad7434001bbf8 = $(`<div id="html_de2d0a5b2ed7f96fafcad7434001bbf8" style="width: 100.0%; height: 100.0%;">         <b>Breeding Place Detected</b><br>         Image: IMG_8140.JPG<br>         Probability: 34.95%<br>         Time: 2025-11-03 14:20:08<br>         Coordinates: (19.072989, 72.900833)         </div>`)[0];
+                popup_b720003134a37a49bba55d84aee1c609.setContent(html_de2d0a5b2ed7f96fafcad7434001bbf8);
+            
+        
+
+        marker_96e34eed9a3456f630ce2e0eaa2fa869.bindPopup(popup_b720003134a37a49bba55d84aee1c609)
+        ;
+
+        
+    
+    
+            marker_96e34eed9a3456f630ce2e0eaa2fa869.bindTooltip(
+                `<div>
+                     Breeding Place - 34.9%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_dfdb7e1a611ad27c9ce1f87e0d515ae1 = L.marker(
+                [19.07292222222222, 72.90069722222223],
+                {}
+            ).addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var icon_5ebd406fd79f6b0cce575760a31e3a9d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "exclamation-triangle", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_dfdb7e1a611ad27c9ce1f87e0d515ae1.setIcon(icon_5ebd406fd79f6b0cce575760a31e3a9d);
+        
+    
+        var popup_cd70e1d20459610d7dcd724b3ed1a4eb = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_93fea965adfe4853f0bd7df0b599645d = $(`<div id="html_93fea965adfe4853f0bd7df0b599645d" style="width: 100.0%; height: 100.0%;">         <b>Breeding Place Detected</b><br>         Image: IMG_8141.JPG<br>         Probability: 68.67%<br>         Time: 2025-11-03 14:20:09<br>         Coordinates: (19.072922, 72.900697)         </div>`)[0];
+                popup_cd70e1d20459610d7dcd724b3ed1a4eb.setContent(html_93fea965adfe4853f0bd7df0b599645d);
+            
+        
+
+        marker_dfdb7e1a611ad27c9ce1f87e0d515ae1.bindPopup(popup_cd70e1d20459610d7dcd724b3ed1a4eb)
+        ;
+
+        
+    
+    
+            marker_dfdb7e1a611ad27c9ce1f87e0d515ae1.bindTooltip(
+                `<div>
+                     Breeding Place - 68.7%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_1ed39ce2682bc8589d17dbe763b80c8c = L.marker(
+                [19.07305, 72.9005138888889],
+                {}
+            ).addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var icon_b9389c343a2ba8214055a320b749ef6b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "exclamation-triangle", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_1ed39ce2682bc8589d17dbe763b80c8c.setIcon(icon_b9389c343a2ba8214055a320b749ef6b);
+        
+    
+        var popup_13247d8b2cf68e4886866845e5dd6f20 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_c86dfc1bb9c5f111f01b320337cf895b = $(`<div id="html_c86dfc1bb9c5f111f01b320337cf895b" style="width: 100.0%; height: 100.0%;">         <b>Breeding Place Detected</b><br>         Image: IMG_8143.JPG<br>         Probability: 33.28%<br>         Time: 2025-11-03 14:20:10<br>         Coordinates: (19.073050, 72.900514)         </div>`)[0];
+                popup_13247d8b2cf68e4886866845e5dd6f20.setContent(html_c86dfc1bb9c5f111f01b320337cf895b);
+            
+        
+
+        marker_1ed39ce2682bc8589d17dbe763b80c8c.bindPopup(popup_13247d8b2cf68e4886866845e5dd6f20)
+        ;
+
+        
+    
+    
+            marker_1ed39ce2682bc8589d17dbe763b80c8c.bindTooltip(
+                `<div>
+                     Breeding Place - 33.3%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_609be0bc150269741493844e304d997c = L.marker(
+                [19.07305277777778, 72.90045277777779],
+                {}
+            ).addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var icon_ca60665d830823ddd12426cd12ab73c2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "exclamation-triangle", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_609be0bc150269741493844e304d997c.setIcon(icon_ca60665d830823ddd12426cd12ab73c2);
+        
+    
+        var popup_0208e1bf873780b31c55c8b0e85e8678 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_85c92447f8355d095bfe6f60eb22fe8c = $(`<div id="html_85c92447f8355d095bfe6f60eb22fe8c" style="width: 100.0%; height: 100.0%;">         <b>Breeding Place Detected</b><br>         Image: IMG_8144.JPG<br>         Probability: 52.07%<br>         Time: 2025-11-03 14:20:10<br>         Coordinates: (19.073053, 72.900453)         </div>`)[0];
+                popup_0208e1bf873780b31c55c8b0e85e8678.setContent(html_85c92447f8355d095bfe6f60eb22fe8c);
+            
+        
+
+        marker_609be0bc150269741493844e304d997c.bindPopup(popup_0208e1bf873780b31c55c8b0e85e8678)
+        ;
+
+        
+    
+    
+            marker_609be0bc150269741493844e304d997c.bindTooltip(
+                `<div>
+                     Breeding Place - 52.1%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_12f43803d7b2ebdc538a01c53e9da3c0 = L.marker(
+                [19.073233333333334, 72.90025277777778],
+                {}
+            ).addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+    
+            var icon_f46ecaaee6373c2ee72ceeaed53989af = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "exclamation-triangle", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_12f43803d7b2ebdc538a01c53e9da3c0.setIcon(icon_f46ecaaee6373c2ee72ceeaed53989af);
+        
+    
+        var popup_920c4a0ee70ba27ff0505afb0e2aa24a = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_758ee75c2e68b66d6fbc249fc284c088 = $(`<div id="html_758ee75c2e68b66d6fbc249fc284c088" style="width: 100.0%; height: 100.0%;">         <b>Breeding Place Detected</b><br>         Image: IMG_8146.JPG<br>         Probability: 73.68%<br>         Time: 2025-11-03 14:20:11<br>         Coordinates: (19.073233, 72.900253)         </div>`)[0];
+                popup_920c4a0ee70ba27ff0505afb0e2aa24a.setContent(html_758ee75c2e68b66d6fbc249fc284c088);
+            
+        
+
+        marker_12f43803d7b2ebdc538a01c53e9da3c0.bindPopup(popup_920c4a0ee70ba27ff0505afb0e2aa24a)
+        ;
+
+        
+    
+    
+            marker_12f43803d7b2ebdc538a01c53e9da3c0.bindTooltip(
+                `<div>
+                     Breeding Place - 73.7%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var heat_map_b0c9531e0599156efb004e1e89a0224c = L.heatLayer(
+                [[19.073205555555557, 72.90023333333333], [19.077966666666665, 72.89826388888889], [19.077938888888887, 72.89827222222223], [19.077938888888887, 72.89827222222223], [19.07795, 72.89821388888889], [19.07795, 72.89821388888889], [19.077938888888887, 72.89825277777778], [19.0782, 72.89804444444445], [19.0782, 72.89804444444445], [19.072975, 72.89978611111111], [19.07306388888889, 72.89995555555556], [19.07272222222222, 72.90035277777778], [19.072716666666665, 72.90034444444446], [19.072733333333332, 72.90031944444445], [19.0727, 72.90035], [19.072519444444445, 72.90031666666667], [19.072688888888887, 72.90034166666668], [19.07275, 72.90030277777778], [19.072905555555554, 72.90040555555557], [19.072944444444445, 72.90058055555556], [19.072969444444443, 72.90071111111112], [19.07298888888889, 72.90083333333334], [19.07292222222222, 72.90069722222223], [19.07305, 72.9005138888889], [19.07305277777778, 72.90045277777779], [19.073233333333334, 72.90025277777778]],
+                {"blur": 25, "gradient": {"0.0": "blue", "0.5": "yellow", "1.0": "red"}, "maxZoom": 18, "minOpacity": 0.5, "radius": 15}
+            );
+        
+    
+            heat_map_b0c9531e0599156efb004e1e89a0224c.addTo(map_fd62359595afff913e2c30096555b9e6);
+        
+</script>
+</html>
